@@ -222,7 +222,7 @@ Whenever the Auto Scaling Group launches a replacement EC2 instance, the same co
 
 A Bash script is configured in `Neon_App_Server_Template` to automate web server installation and website deployment during EC2 instance initialization.
 
-**Script Location:** [scripts/userdata.sh](scripts/userdata.sh)
+**Script Location:** [userdata.sh](Scripts/userdata.sh)
 
 **Deployment Process:**
 
