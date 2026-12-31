@@ -9,7 +9,7 @@ The project demonstrates AWS networking, load balancing, automated instance mana
 ## Project Status
 
 - **Deployment:** Successfully completed and validated.
-- **Website URL:** 'https://www.web-info.xyz' (Previously hosted)
+- **Website URL:** `https://www.web-info.xyz` (Previously hosted)
 - **Current Status:** AWS resources decommissioned to avoid recurring costs.
 
 Architecture diagrams, deployment scripts, configuration
