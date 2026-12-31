@@ -304,7 +304,7 @@ The test demonstrates automated instance recovery and the ability of the archite
 **Issue:** Registered EC2 instances were failing health checks, affecting application availability.
 
 **Troubleshooting:**
-- Verified Http web server configuration and User Data execution.
+- Verified Apache web server configuration and User Data execution.
 - Reviewed health check settings and grace period.
 - Configured the `Neon Application Security group` to accept HTTP traffic on port 80 from `NEON_ALB_SG`.
 
