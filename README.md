@@ -6,7 +6,14 @@ Designed and deployed a highly available, secure web hosting architecture across
 
 The project demonstrates AWS networking, load balancing, automated instance management, private subnet deployment, DNS management, SSL/TLS encryption and automated website deployment using Bash scripting.
 
-Website: https://web-info.xyz
+## Project Status
+
+- **Deployment:** Successfully completed and validated.
+- **Website URL:** 'https://www.web-info.xyz' (Previously hosted)
+- **Current Status:** AWS resources decommissioned to avoid recurring costs.
+
+Architecture diagrams, deployment scripts, configuration
+screenshots and testing evidence are available in this repository.
 
 ## Architecture Diagram
 
